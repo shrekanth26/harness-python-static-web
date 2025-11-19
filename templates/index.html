@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Static Image Page</title>
+  <style>
+    body { font-family: Arial; text-align: center; background-color: #f5f5f5; }
+    img { width: 300px; margin: 20px; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Welcome to My Image Gallery</h1>
+  <img src="{{ url_for('static', filename='images/pic1.jpg') }}">
+  <img src="{{ url_for('static', filename='images/pic2.jpg') }}">
+</body>
+</html>
